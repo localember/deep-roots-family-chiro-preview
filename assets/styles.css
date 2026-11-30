@@ -205,6 +205,13 @@ p { margin: 0 0 1rem; }
   max-width: 44rem;
 }
 
+@media (min-width: 1100px) {
+  .hook-band p {
+    white-space: nowrap;
+    max-width: none;
+  }
+}
+
 .hero {
   padding: 1.5rem 1.25rem 3rem;
   text-align: center;
