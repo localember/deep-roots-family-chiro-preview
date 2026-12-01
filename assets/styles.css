@@ -206,7 +206,8 @@ p { margin: 0 0 1rem; }
 }
 .hook-divider {
   display: block;
-  width: 3.75rem;
+  width: 100%;
+  max-width: var(--content);
   height: 2px;
   margin: 0.9rem auto 0.15rem;
   border: 0;
