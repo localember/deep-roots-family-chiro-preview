@@ -204,6 +204,14 @@ p { margin: 0 0 1rem; }
   margin: 0 auto;
   max-width: 44rem;
 }
+.hook-divider {
+  display: block;
+  width: 3.75rem;
+  height: 2px;
+  margin: 0.9rem auto 0.15rem;
+  border: 0;
+  background: var(--light-green);
+}
 
 @media (min-width: 1100px) {
   .hook-band p {
