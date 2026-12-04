@@ -1,18 +1,15 @@
 :root {
   --cream: #f3ecdc;
-  --cream-dark: #e8dfc8;
   --dark-green: #2f4a3c;
-  --dark-green-2: #24382e;
   --light-green: #6e7b4e;
   --white: #ffffff;
   --black: #000000;
-  --text: #24382e;
-  --muted: #4a5c50;
+  --text: #2f4a3c;
   --banner-h: 2.4rem;
   --topbar-h: 2.6rem;
   --header-h: 5.25rem;
-  --font-heading: "Tinos", "Times New Roman", Times, serif;
-  --font-body: "Outfit", system-ui, sans-serif;
+  --font-heading: "Times New Roman", "Tinos", Times, serif;
+  --font-body: "Times New Roman", "Tinos", Times, serif;
   --content: 70rem;
   --radius: 0.35rem;
 }
@@ -174,7 +171,7 @@ p { margin: 0 0 1rem; }
 }
 
 .video-section {
-  background: var(--dark-green-2);
+  background: var(--dark-green);
   padding: 0;
 }
 .video-frame {
@@ -250,7 +247,7 @@ p { margin: 0 0 1rem; }
   height: auto;
   max-height: min(78vh, 52rem);
   object-fit: contain;
-  background: var(--cream-dark);
+  background: var(--cream);
 }
 
 .section { padding: 3.5rem 0; }
@@ -305,7 +302,8 @@ p { margin: 0 0 1rem; }
 .welcome-actions { margin: 1.5rem 0 0; }
 
 .gonstead h2 { text-align: center; font-size: clamp(1.85rem, 4vw, 2.6rem); }
-.gonstead-intro { text-align: center; max-width: 40rem; margin: 0 auto 2rem; }
+.gonstead-intro { text-align: center; max-width: 46rem; margin: 0 auto 2rem; }
+.gonstead-lead { font-family: var(--font-heading); font-weight: 700; font-size: 1.25rem; color: var(--dark-green); }
 .method-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -326,7 +324,7 @@ p { margin: 0 0 1rem; }
 .method-card p {
   margin: 0;
   font-size: 0.92rem;
-  color: var(--muted);
+  color: var(--dark-green);
   line-height: 1.45;
 }
 
@@ -350,7 +348,7 @@ p { margin: 0 0 1rem; }
   margin: 0 0 0.35rem;
 }
 .bio h2 { font-size: clamp(1.85rem, 3.5vw, 2.5rem); margin-bottom: 0.15rem; }
-.bio-practice { font-weight: 500; color: var(--muted); margin: 0 0 1rem; }
+.bio-practice { font-weight: 500; color: var(--dark-green); margin: 0 0 1rem; }
 .bio blockquote {
   margin: 0 0 1.15rem;
   padding: 0;
@@ -394,14 +392,14 @@ p { margin: 0 0 1rem; }
 .field { display: flex; flex-direction: column; gap: 0.3rem; }
 .field.full { grid-column: 1 / -1; }
 .field label { font-size: 0.85rem; font-weight: 500; }
-.req { color: #a94442; }
+.req { color: var(--cream); }
 .field input,
 .field textarea {
   font: inherit;
   padding: 0.65rem 0.75rem;
   border: 1px solid rgba(243, 236, 220, 0.35);
   border-radius: var(--radius);
-  background: var(--dark-green-2);
+  background: var(--dark-green);
   color: var(--cream);
   width: 100%;
 }
@@ -419,7 +417,7 @@ p { margin: 0 0 1rem; }
 .confirmation {
   max-width: 36rem;
   margin: 1.5rem auto 0;
-  background: var(--dark-green-2);
+  background: var(--dark-green);
   color: var(--cream);
   padding: 1.5rem 1.25rem;
   border-radius: var(--radius);
@@ -437,7 +435,7 @@ p { margin: 0 0 1rem; }
 }
 
 .site-footer {
-  background: var(--dark-green-2);
+  background: var(--dark-green);
   color: var(--cream);
   padding: 2.5rem 0 2rem;
   font-size: 0.95rem;
@@ -470,7 +468,7 @@ p { margin: 0 0 1rem; }
 .legal-page { padding: 2.5rem 0 4rem; }
 .legal-page h1 { font-size: clamp(2rem, 4vw, 2.8rem); }
 .legal-page h2 { font-size: 1.4rem; margin-top: 1.75rem; }
-.legal-page .meta { color: var(--muted); margin-bottom: 1.5rem; }
+.legal-page .meta { color: var(--dark-green); margin-bottom: 1.5rem; }
 
 .not-found { padding: 5rem 1.25rem; text-align: center; }
 
