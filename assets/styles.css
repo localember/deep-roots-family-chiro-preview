@@ -121,7 +121,7 @@ p { margin: 0 0 1rem; }
 }
 .logo-link { display: block; flex: 0 0 auto; }
 .logo-link img {
-  width: min(16rem, 58vw);
+  width: min(11.2rem, 41vw);
   height: auto;
 }
 
@@ -152,7 +152,7 @@ p { margin: 0 0 1rem; }
   text-decoration: none;
   color: var(--dark-green);
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: 1.0625rem;
   letter-spacing: 0.02em;
 }
 .site-nav a:hover { color: var(--light-green); }
@@ -506,6 +506,6 @@ p { margin: 0 0 1rem; }
   body { font-size: 1rem; }
   .method-grid { grid-template-columns: 1fr; }
   .method-grid .method-card:last-child { grid-column: 1; }
-  .logo-link img { width: min(13.5rem, 70vw); }
+  .logo-link img { width: min(9.45rem, 49vw); }
   .hero { padding-left: 1rem; padding-right: 1rem; }
 }
