@@ -19,6 +19,20 @@
 *::after { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
+#about,
+#gonstead,
+#bio,
+#waitlist {
+  scroll-margin-top: 12rem;
+}
+@media (max-width: 720px) {
+  #about,
+  #gonstead,
+  #bio,
+  #waitlist {
+    scroll-margin-top: 11rem;
+  }
+}
 
 body {
   margin: 0;
