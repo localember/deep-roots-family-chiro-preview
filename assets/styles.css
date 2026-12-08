@@ -426,6 +426,24 @@ p { margin: 0 0 1rem; }
 }
 .form-actions { grid-column: 1 / -1; margin-top: 0.4rem; }
 .waitlist .btn { min-width: 10rem; }
+.waitlist-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  text-align: left;
+}
+.waitlist-split .waitlist-form {
+  max-width: none;
+  margin: 0;
+}
+.waitlist-map iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 450px;
+  border: 0;
+  display: block;
+}
 .hp { position: absolute; left: -100vw; width: 1px; height: 1px; overflow: hidden; }
 
 .confirmation {
@@ -492,6 +510,7 @@ p { margin: 0 0 1rem; }
   .bio-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .bio-photo { max-width: 22rem; }
   .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .waitlist-split { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 720px) {
