@@ -32,9 +32,10 @@
     var email = form.querySelector("#email");
     var fname = form.querySelector("#fname");
     var lname = form.querySelector("#lname");
+    var phone = form.querySelector("#phone");
     var hp = form.querySelector("#hpname");
     if (hp && hp.value) return;
-    if (!fname.value.trim() || !lname.value.trim() || !email.value.trim() || !email.checkValidity()) {
+    if (!fname.value.trim() || !lname.value.trim() || !email.value.trim() || !email.checkValidity() || !phone || !phone.value.trim()) {
       form.reportValidity();
       return;
     }
